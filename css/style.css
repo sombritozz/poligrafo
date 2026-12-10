@@ -1,0 +1,163 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('../assets/detetive.jpg');
+    background-size: 100%;
+    color: white;
+    -webkit-text-stroke: 0.2px black;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.pergunta {
+    background-color: #676444;
+    padding: 90px;
+    font-size: 20px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin: 10px auto;
+    max-width: 600px;
+    width: 90%;
+    display: none;
+}
+
+#txt-pergunta{
+    font-size: 28px;
+}
+
+.pergunta.ativa {
+    display: block;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+    justify-content: center;
+}
+
+.navegacao {
+    margin-top: 12px;
+    min-height: 40px; /* espaço reservado para o botão voltar (imagem depois) */
+}
+
+.resposta{
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    width: 250px;
+    height: 50px;
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: #8E8F57;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+}
+
+#voltar-inicio,
+#comecar {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    width: 300px;
+    height: 60px;
+    margin: 30px;
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: #8E8F57;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.resposta:hover,
+#voltar-inicio:hover,
+#comecar:hover {
+    background-color: #555633;
+}
+
+.btn-voltar {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: #535223;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+}
+
+.btn-voltar:hover{
+    background-color: #363517;
+}
+
+.btn-voltar,
+#voltar-inicio,
+#comecar {
+    min-width: 100px;
+    min-height: 40px;
+    /* espaço para virar imagem depois: background-image, background-size, etc. */
+}
+
+.resposta,
+.btn-voltar,
+#comecar,
+#voltar-inicio {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.resposta:hover,
+.btn-voltar:hover,
+#comecar:hover,
+#voltar-inicio:hover {
+    transform: translateY(-2px);
+}
+
+#perguntas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-height: 70vh;
+}
+
+#inicio, #fim {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    border: solid 2px black;
+    border-radius: 10px;
+    background-color: #676444;
+
+}
+
+#teste-finalizado{
+    font-size: 60px;
+    margin: 30px;
+}
+
+#mensagem-resultado {
+    font-size: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}

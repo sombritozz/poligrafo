@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Teste do Polígrafo</title>
+</head>
+<body>
+    <div id="inicio">
+        <h1>Teste do Polígrafo</h1>
+        <img src="assets/logo.png" alt="logo" style="width: 200px; height: 200px; margin-top: -50px;">
+        <h2>Um homem chamado Ruben Oliveira foi assasinado na noite do dia 19/10/2026, às 19:39. Responda correta e sinceramente o formulário de perguntas,
+            para podermos identificar certamente se foi você que cometeu o homicídio.
+        </h2>
+        <div class="botoes">
+            <button id="comecar">Começar o teste</button>
+        </div>
+    </div>
+
+    <div id="perguntas" style="display: none;">
+        <div class="pergunta ativa">
+            <div id="txt-pergunta">1. Você conhecia a vítima?</div> 
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <!-- Espaço para botão voltar (imagem depois) -->
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">2. Você trabalhava com a vítima?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">3. Você tinha alguma conexão com a vítima?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">4. Você tinha conflitos com a vítima?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">5. Você tinha problemas com a família da vítima?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">6. Você conhecia os familiares da vítima?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">7. Você estava perto do local do crime quando ocorreu?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">8. Você estava trabalhando quando o crime ocorreu?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">9. Você sabia onde a vítima morava?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+
+        <div class="pergunta">
+            <div id="txt-pergunta">10. Você possui uma arma de fogo em sua residência?</div>
+            <div class="botoes">
+                <button class="resposta">Sim</button>
+                <button class="resposta">Não</button>
+            </div>
+            <div class="navegacao">
+                <button class="btn-voltar">Voltar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="fim" style="display: none;">
+        <h2 id="teste-finalizado">Teste finalizado.</h2>
+        <img src="assets/logo.png" alt="logo" style="width: 200px; height: 200px; margin-top: -50px;">
+        <p id="mensagem-resultado"></p>
+        <div class="botoes">
+            <button id="voltar-inicio">Voltar ao início</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
